@@ -1,0 +1,4 @@
+Nama fail: index.html
+Type: HTML file
+Size: 15KB
+Content: Kod HTML dari chat
